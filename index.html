@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IP Locator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>IP Locator</h1>
+    <p class="sub">Enter an IP address to see its address, latitude and longitude.</p>
+    <form id="form">
+      <input id="ip" placeholder="e.g. 8.8.8.8" autocomplete="off" aria-label="IP address">
+      <button id="go" type="submit">Find</button>
+    </form>
+    <button class="mine" id="mine" type="button">Use my own IP</button>
+    <div id="out" aria-live="polite"></div>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
